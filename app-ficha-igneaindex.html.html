@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ficha Ígnea mudou de endereço</title>
+<meta name="theme-color" content="#0e0907">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  html,body{min-height:100%}
+  body{background:radial-gradient(ellipse at 50% 0%,#3a1a0c 0%,#140b07 55%,#0b0605 100%);color:#efe2c6;font-family:'EB Garamond',Georgia,serif;
+       display:flex;align-items:center;justify-content:center;padding:32px 22px;min-height:100vh}
+  .card{width:100%;max-width:420px;text-align:center}
+  .logo{width:min(260px,70vw);display:block;margin:0 auto 18px;filter:drop-shadow(0 6px 24px rgba(226,96,60,.35))}
+  .kicker{font-family:'Cinzel',serif;letter-spacing:.35em;font-size:11px;color:#b8945a;margin-bottom:14px}
+  h1{font-family:'Cinzel',serif;font-size:24px;line-height:1.25;color:#f3dca6;margin-bottom:12px}
+  p{font-size:17px;line-height:1.5;color:#cdbb98}
+  .end{display:inline-block;margin:16px 0 26px;padding:8px 16px;border-radius:999px;border:1px solid rgba(226,190,122,.35);
+       font-family:'Cinzel',serif;font-size:14px;letter-spacing:.04em;color:#f0d49a;background:rgba(226,190,122,.06)}
+  .btn{display:block;width:100%;padding:15px 18px;border-radius:999px;text-decoration:none;font-family:'Cinzel',serif;font-weight:700;
+       letter-spacing:.12em;font-size:14px;margin-top:12px}
+  .ouro{background:linear-gradient(135deg,#e2be7a,#b98a43);color:#1b0f08;box-shadow:0 6px 22px rgba(226,190,122,.25)}
+  .linha{border:1px solid rgba(226,190,122,.45);color:#e8cc80}
+  .passos{margin-top:26px;text-align:left;padding:14px 16px;border-radius:14px;border:1px solid rgba(226,190,122,.15);background:rgba(255,255,255,.02)}
+  .passos b{font-family:'Cinzel',serif;font-size:12px;letter-spacing:.12em;color:#b8945a;display:block;margin-bottom:6px}
+  .passos li{font-size:15px;color:#c6b391;line-height:1.5;margin-left:18px}
+  small{display:block;margin-top:22px;font-size:13px;color:#8a7756}
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="../logo-ficha-ignea.png" alt="Ficha Ígnea">
+    <div class="kicker">AVISO DA MESA</div>
+    <h1>O Ficha Ígnea mudou de endereço</h1>
+    <p>Suas fichas e campanhas continuam salvas na sua conta. É só entrar no endereço novo com o mesmo login.</p>
+    <span class="end">app.fichaignea.com.br</span>
+    <a class="btn ouro" href="https://app.fichaignea.com.br/download/ficha-ignea.apk">Baixar o app novo</a>
+    <a class="btn linha" href="https://app.fichaignea.com.br/">Abrir no navegador</a>
+    <div class="passos">
+      <b>TEM O APP INSTALADO?</b>
+      <ol>
+        <li>Toque em <i>Baixar o app novo</i>.</li>
+        <li>Instale por cima do app atual.</li>
+        <li>Entre com o mesmo e-mail e senha.</li>
+      </ol>
+    </div>
+    <small>No computador, o Ficha Ígnea agora fica em fichaignea.com.br</small>
+  </main>
+<script>
+  // No navegador comum leva direto pro endereço novo; dentro do app antigo, fica no aviso
+  if (!/; wv\)/.test(navigator.userAgent)) setTimeout(function () { location.replace("https://app.fichaignea.com.br/"); }, 4000);
+</script>
+</body>
+</html>
